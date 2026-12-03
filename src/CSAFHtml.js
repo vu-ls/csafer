@@ -273,7 +273,7 @@ const CSAFHtml = ({result}) => {
 				   <h4>Acknowledgments</h4>
 				   {vul.acknowledgments?.map((ack, index) => {
 				       return(
-					   <p key={`ack-${index}`}>{vul.cve} was reported by {ack.names.join(", ")} {ack.organization ? `${ack.organization}` : ''}</p>
+					   <p key={`ack-${index}`}>{vul.cve} was reported by {ack.names?.join(", ")} {ack.organization ? `${ack.organization}` : ''}</p>
 				       )
 				   })}
 			       </>
